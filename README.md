@@ -57,6 +57,6 @@ this data drive much of the response.
 
 ## Files
 - `youtube_sponsorship_pipeline.ipynb`: data collection, MongoDB joins, sentiment scoring
-- `cleaning_and_modeling.ipynb`: brand parsing, feature engineering, modeling, evaluation
-- `Executive_Summary.docx`: one-page summary of findings
-- `Final_Presentation.pdf`: presentation slides
+- `Cleaning_and_Modeling_combined.ipynb`: brand parsing, feature engineering, modeling, evaluation
+- `Executive Summary.docx`: one-page summary of findings
+- `514 Final Project - YouTube Sponsorship.pdf`: presentation slides
